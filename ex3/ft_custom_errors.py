@@ -1,3 +1,6 @@
+#!/usr/bin/env python3
+
+
 class GardenError(Exception):
     def __init__(self, name: str = "Unknown Garden Error") -> None:
         super().__init__(name)
