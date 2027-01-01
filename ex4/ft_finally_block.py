@@ -12,7 +12,7 @@ def water_plant(plant_name: str) -> None:
     if plant_name == str.capitalize(plant_name):
         print(f"Watering {plant_name}: [OK]")
     else:
-        raise PlantError(f"Invalid plant name to water: {plant_name}")
+        raise PlantError(f"Invalid plant name to water: '{plant_name}'")
 
 
 def test_watering_system(plant_names: list[str]) -> None:
